@@ -1,0 +1,9 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`should render the component correctly 1`] = `
+<DocumentFragment>
+  <h2>
+    Hello World
+  </h2>
+</DocumentFragment>
+`;
